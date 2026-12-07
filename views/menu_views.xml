@@ -1,0 +1,24 @@
+<odoo>
+    <menuitem id="menu_consumable_manager_root"
+              name="Consumable Manager"
+              sequence="35"
+              groups="stock.group_stock_manager,consumable_storable_manager.group_consumable_manager_user"/>
+    <menuitem id="menu_consumable_manager_products"
+              name="Consumable Products"
+              parent="menu_consumable_manager_root"
+              action="action_consumable_manager_products"
+              sequence="10"
+              groups="stock.group_stock_manager,consumable_storable_manager.group_consumable_manager_user"/>
+    <menuitem id="menu_consumable_manager_history"
+              name="Copy History"
+              parent="menu_consumable_manager_root"
+              action="action_consumable_manager_copy_history"
+              sequence="20"
+              groups="stock.group_stock_manager,consumable_storable_manager.group_consumable_manager_user"/>
+    <menuitem id="menu_consumable_manager_settings"
+              name="Access Settings"
+              parent="menu_consumable_manager_root"
+              action="action_consumable_manager_settings"
+              sequence="30"
+              groups="stock.group_stock_manager"/>
+</odoo>

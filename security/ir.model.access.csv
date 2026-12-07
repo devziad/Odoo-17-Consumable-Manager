@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_consumable_manager_wizard_stock_manager,consumable.manager.wizard stock manager,model_consumable_manager_wizard,stock.group_stock_manager,1,1,1,1
+access_consumable_manager_link_stock_manager,consumable.manager.link stock manager,model_consumable_manager_link,stock.group_stock_manager,1,0,1,1
+access_consumable_manager_wizard_user,consumable.manager.wizard user,model_consumable_manager_wizard,consumable_storable_manager.group_consumable_manager_user,1,1,1,1
+access_consumable_manager_link_user,consumable.manager.link user,model_consumable_manager_link,consumable_storable_manager.group_consumable_manager_user,1,0,1,0
+access_consumable_manager_settings_stock_manager,consumable.manager.settings stock manager,model_consumable_manager_settings,stock.group_stock_manager,1,1,1,1

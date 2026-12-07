@@ -1,0 +1,63 @@
+<odoo>
+    <record id="view_consumable_manager_product_tree" model="ir.ui.view">
+        <field name="name">consumable.manager.product.tree</field>
+        <field name="model">product.template</field>
+        <field name="arch" type="xml">
+            <tree string="Consumables Ready to Process" js_class="consumable_manager_unlimited_list"
+                  create="0" edit="0" delete="0"
+                  decoration-muted="not active">
+                <header>
+                    <button name="action_open_copy_wizard" type="object"
+                            string="Copy as Storable" icon="fa-clone" class="btn-primary"/>
+                    <button name="action_open_archive_wizard" type="object"
+                            string="Archive" icon="fa-archive"/>
+                    <button name="action_open_delete_wizard" type="object"
+                            string="Delete Permanently" icon="fa-trash"
+                            groups="stock.group_stock_manager"/>
+                </header>
+                <field name="name"/>
+                <field name="default_code" string="Internal Reference"/>
+                <field name="barcode" optional="hide"/>
+                <field name="categ_id" optional="show"/>
+                <field name="uom_id" optional="hide"/>
+                <field name="active" widget="boolean_toggle"/>
+                <button name="action_open_copy_wizard" type="object" string="Copy"
+                        icon="fa-clone" title="Copy as Storable"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_consumable_manager_product_search" model="ir.ui.view">
+        <field name="name">consumable.manager.product.search</field>
+        <field name="model">product.template</field>
+        <field name="arch" type="xml">
+            <search string="Search Consumable Products">
+                <field name="name"/>
+                <field name="default_code"/>
+                <field name="barcode"/>
+                <field name="categ_id"/>
+                <filter name="active_products" string="Active" domain="[('active', '=', True)]"/>
+                <filter name="archived_products" string="Archived" domain="[('active', '=', False)]"/>
+                <group expand="0" string="Group By">
+                    <filter name="group_category" string="Category" context="{'group_by': 'categ_id'}"/>
+                    <filter name="group_active" string="Active" context="{'group_by': 'active'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_consumable_manager_products" model="ir.actions.act_window">
+        <field name="name">Consumable Products</field>
+        <field name="res_model">product.template</field>
+        <field name="view_mode">tree,form</field>
+        <field name="view_id" ref="view_consumable_manager_product_tree"/>
+        <field name="search_view_id" ref="view_consumable_manager_product_search"/>
+        <field name="groups_id" eval="[(4, ref('stock.group_stock_manager')), (4, ref('consumable_storable_manager.group_consumable_manager_user'))]"/>
+        <field name="domain">[('type', '=', 'consu'), ('consumable_manager_copy_ids', '=', False), ('name', 'not ilike', '%(copy)%')]</field>
+        <field name="context">{'active_test': False}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No unprocessed Consumable products found.</p>
+            <p>Products copied successfully are removed from this queue and listed in Copy History.</p>
+        </field>
+    </record>
+</odoo>

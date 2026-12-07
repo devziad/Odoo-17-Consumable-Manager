@@ -1,0 +1,1604 @@
+<odoo>
+    <data noupdate="1">
+        <record id="demo_storable_001" model="product.template">
+            <field name="name">CSM TEST 001 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-001</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_002" model="product.template">
+            <field name="name">CSM TEST 002 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-002</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_003" model="product.template">
+            <field name="name">CSM TEST 003 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-003</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_004" model="product.template">
+            <field name="name">CSM TEST 004 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-004</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_005" model="product.template">
+            <field name="name">CSM TEST 005 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-005</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_006" model="product.template">
+            <field name="name">CSM TEST 006 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-006</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_007" model="product.template">
+            <field name="name">CSM TEST 007 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-007</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_008" model="product.template">
+            <field name="name">CSM TEST 008 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-008</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_009" model="product.template">
+            <field name="name">CSM TEST 009 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-009</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_010" model="product.template">
+            <field name="name">CSM TEST 010 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-010</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_011" model="product.template">
+            <field name="name">CSM TEST 011 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-011</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_012" model="product.template">
+            <field name="name">CSM TEST 012 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-012</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_013" model="product.template">
+            <field name="name">CSM TEST 013 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-013</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_014" model="product.template">
+            <field name="name">CSM TEST 014 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-014</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_015" model="product.template">
+            <field name="name">CSM TEST 015 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-015</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_016" model="product.template">
+            <field name="name">CSM TEST 016 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-016</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_017" model="product.template">
+            <field name="name">CSM TEST 017 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-017</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_018" model="product.template">
+            <field name="name">CSM TEST 018 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-018</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_019" model="product.template">
+            <field name="name">CSM TEST 019 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-019</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_020" model="product.template">
+            <field name="name">CSM TEST 020 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-020</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_021" model="product.template">
+            <field name="name">CSM TEST 021 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-021</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_022" model="product.template">
+            <field name="name">CSM TEST 022 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-022</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_023" model="product.template">
+            <field name="name">CSM TEST 023 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-023</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_024" model="product.template">
+            <field name="name">CSM TEST 024 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-024</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_025" model="product.template">
+            <field name="name">CSM TEST 025 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-025</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_026" model="product.template">
+            <field name="name">CSM TEST 026 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-026</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_027" model="product.template">
+            <field name="name">CSM TEST 027 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-027</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_028" model="product.template">
+            <field name="name">CSM TEST 028 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-028</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_029" model="product.template">
+            <field name="name">CSM TEST 029 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-029</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_030" model="product.template">
+            <field name="name">CSM TEST 030 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-030</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_031" model="product.template">
+            <field name="name">CSM TEST 031 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-031</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_032" model="product.template">
+            <field name="name">CSM TEST 032 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-032</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_033" model="product.template">
+            <field name="name">CSM TEST 033 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-033</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_034" model="product.template">
+            <field name="name">CSM TEST 034 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-034</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_035" model="product.template">
+            <field name="name">CSM TEST 035 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-035</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_036" model="product.template">
+            <field name="name">CSM TEST 036 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-036</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_037" model="product.template">
+            <field name="name">CSM TEST 037 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-037</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_038" model="product.template">
+            <field name="name">CSM TEST 038 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-038</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_039" model="product.template">
+            <field name="name">CSM TEST 039 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-039</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_040" model="product.template">
+            <field name="name">CSM TEST 040 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-040</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_041" model="product.template">
+            <field name="name">CSM TEST 041 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-041</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_042" model="product.template">
+            <field name="name">CSM TEST 042 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-042</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_043" model="product.template">
+            <field name="name">CSM TEST 043 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-043</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_044" model="product.template">
+            <field name="name">CSM TEST 044 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-044</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_045" model="product.template">
+            <field name="name">CSM TEST 045 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-045</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_046" model="product.template">
+            <field name="name">CSM TEST 046 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-046</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_047" model="product.template">
+            <field name="name">CSM TEST 047 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-047</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_048" model="product.template">
+            <field name="name">CSM TEST 048 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-048</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_049" model="product.template">
+            <field name="name">CSM TEST 049 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-049</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_050" model="product.template">
+            <field name="name">CSM TEST 050 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-050</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_051" model="product.template">
+            <field name="name">CSM TEST 051 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-051</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_052" model="product.template">
+            <field name="name">CSM TEST 052 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-052</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_053" model="product.template">
+            <field name="name">CSM TEST 053 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-053</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_054" model="product.template">
+            <field name="name">CSM TEST 054 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-054</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_055" model="product.template">
+            <field name="name">CSM TEST 055 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-055</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_056" model="product.template">
+            <field name="name">CSM TEST 056 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-056</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_057" model="product.template">
+            <field name="name">CSM TEST 057 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-057</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_058" model="product.template">
+            <field name="name">CSM TEST 058 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-058</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_059" model="product.template">
+            <field name="name">CSM TEST 059 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-059</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_060" model="product.template">
+            <field name="name">CSM TEST 060 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-060</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_061" model="product.template">
+            <field name="name">CSM TEST 061 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-061</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_062" model="product.template">
+            <field name="name">CSM TEST 062 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-062</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_063" model="product.template">
+            <field name="name">CSM TEST 063 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-063</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_064" model="product.template">
+            <field name="name">CSM TEST 064 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-064</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_065" model="product.template">
+            <field name="name">CSM TEST 065 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-065</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_066" model="product.template">
+            <field name="name">CSM TEST 066 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-066</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_067" model="product.template">
+            <field name="name">CSM TEST 067 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-067</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_068" model="product.template">
+            <field name="name">CSM TEST 068 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-068</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_069" model="product.template">
+            <field name="name">CSM TEST 069 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-069</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_070" model="product.template">
+            <field name="name">CSM TEST 070 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-070</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_071" model="product.template">
+            <field name="name">CSM TEST 071 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-071</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_072" model="product.template">
+            <field name="name">CSM TEST 072 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-072</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_073" model="product.template">
+            <field name="name">CSM TEST 073 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-073</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_074" model="product.template">
+            <field name="name">CSM TEST 074 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-074</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_075" model="product.template">
+            <field name="name">CSM TEST 075 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-075</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_076" model="product.template">
+            <field name="name">CSM TEST 076 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-076</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_077" model="product.template">
+            <field name="name">CSM TEST 077 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-077</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_078" model="product.template">
+            <field name="name">CSM TEST 078 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-078</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_079" model="product.template">
+            <field name="name">CSM TEST 079 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-079</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_080" model="product.template">
+            <field name="name">CSM TEST 080 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-080</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_081" model="product.template">
+            <field name="name">CSM TEST 081 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-081</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_082" model="product.template">
+            <field name="name">CSM TEST 082 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-082</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_083" model="product.template">
+            <field name="name">CSM TEST 083 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-083</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_084" model="product.template">
+            <field name="name">CSM TEST 084 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-084</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_085" model="product.template">
+            <field name="name">CSM TEST 085 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-085</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_086" model="product.template">
+            <field name="name">CSM TEST 086 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-086</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_087" model="product.template">
+            <field name="name">CSM TEST 087 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-087</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_088" model="product.template">
+            <field name="name">CSM TEST 088 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-088</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_089" model="product.template">
+            <field name="name">CSM TEST 089 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-089</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_090" model="product.template">
+            <field name="name">CSM TEST 090 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-090</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_091" model="product.template">
+            <field name="name">CSM TEST 091 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-091</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_092" model="product.template">
+            <field name="name">CSM TEST 092 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-092</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_093" model="product.template">
+            <field name="name">CSM TEST 093 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-093</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_094" model="product.template">
+            <field name="name">CSM TEST 094 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-094</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_095" model="product.template">
+            <field name="name">CSM TEST 095 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-095</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_096" model="product.template">
+            <field name="name">CSM TEST 096 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-096</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_097" model="product.template">
+            <field name="name">CSM TEST 097 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-097</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_098" model="product.template">
+            <field name="name">CSM TEST 098 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-098</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_099" model="product.template">
+            <field name="name">CSM TEST 099 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-099</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_storable_100" model="product.template">
+            <field name="name">CSM TEST 100 - Storable</field>
+            <field name="type">product</field>
+            <field name="default_code">CSM-ST-100</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_001" model="product.template">
+            <field name="name">CSM TEST 001 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-001</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_002" model="product.template">
+            <field name="name">CSM TEST 002 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-002</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_003" model="product.template">
+            <field name="name">CSM TEST 003 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-003</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_004" model="product.template">
+            <field name="name">CSM TEST 004 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-004</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_005" model="product.template">
+            <field name="name">CSM TEST 005 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-005</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_006" model="product.template">
+            <field name="name">CSM TEST 006 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-006</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_007" model="product.template">
+            <field name="name">CSM TEST 007 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-007</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_008" model="product.template">
+            <field name="name">CSM TEST 008 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-008</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_009" model="product.template">
+            <field name="name">CSM TEST 009 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-009</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_010" model="product.template">
+            <field name="name">CSM TEST 010 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-010</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_011" model="product.template">
+            <field name="name">CSM TEST 011 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-011</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_012" model="product.template">
+            <field name="name">CSM TEST 012 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-012</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_013" model="product.template">
+            <field name="name">CSM TEST 013 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-013</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_014" model="product.template">
+            <field name="name">CSM TEST 014 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-014</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_015" model="product.template">
+            <field name="name">CSM TEST 015 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-015</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_016" model="product.template">
+            <field name="name">CSM TEST 016 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-016</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_017" model="product.template">
+            <field name="name">CSM TEST 017 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-017</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_018" model="product.template">
+            <field name="name">CSM TEST 018 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-018</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_019" model="product.template">
+            <field name="name">CSM TEST 019 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-019</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_020" model="product.template">
+            <field name="name">CSM TEST 020 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-020</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_021" model="product.template">
+            <field name="name">CSM TEST 021 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-021</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_022" model="product.template">
+            <field name="name">CSM TEST 022 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-022</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_023" model="product.template">
+            <field name="name">CSM TEST 023 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-023</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_024" model="product.template">
+            <field name="name">CSM TEST 024 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-024</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_025" model="product.template">
+            <field name="name">CSM TEST 025 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-025</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_026" model="product.template">
+            <field name="name">CSM TEST 026 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-026</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_027" model="product.template">
+            <field name="name">CSM TEST 027 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-027</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_028" model="product.template">
+            <field name="name">CSM TEST 028 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-028</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_029" model="product.template">
+            <field name="name">CSM TEST 029 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-029</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_030" model="product.template">
+            <field name="name">CSM TEST 030 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-030</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_031" model="product.template">
+            <field name="name">CSM TEST 031 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-031</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_032" model="product.template">
+            <field name="name">CSM TEST 032 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-032</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_033" model="product.template">
+            <field name="name">CSM TEST 033 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-033</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_034" model="product.template">
+            <field name="name">CSM TEST 034 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-034</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_035" model="product.template">
+            <field name="name">CSM TEST 035 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-035</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_036" model="product.template">
+            <field name="name">CSM TEST 036 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-036</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_037" model="product.template">
+            <field name="name">CSM TEST 037 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-037</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_038" model="product.template">
+            <field name="name">CSM TEST 038 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-038</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_039" model="product.template">
+            <field name="name">CSM TEST 039 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-039</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_040" model="product.template">
+            <field name="name">CSM TEST 040 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-040</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_041" model="product.template">
+            <field name="name">CSM TEST 041 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-041</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_042" model="product.template">
+            <field name="name">CSM TEST 042 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-042</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_043" model="product.template">
+            <field name="name">CSM TEST 043 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-043</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_044" model="product.template">
+            <field name="name">CSM TEST 044 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-044</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_045" model="product.template">
+            <field name="name">CSM TEST 045 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-045</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_046" model="product.template">
+            <field name="name">CSM TEST 046 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-046</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_047" model="product.template">
+            <field name="name">CSM TEST 047 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-047</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_048" model="product.template">
+            <field name="name">CSM TEST 048 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-048</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_049" model="product.template">
+            <field name="name">CSM TEST 049 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-049</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_050" model="product.template">
+            <field name="name">CSM TEST 050 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-050</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_051" model="product.template">
+            <field name="name">CSM TEST 051 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-051</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_052" model="product.template">
+            <field name="name">CSM TEST 052 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-052</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_053" model="product.template">
+            <field name="name">CSM TEST 053 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-053</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_054" model="product.template">
+            <field name="name">CSM TEST 054 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-054</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_055" model="product.template">
+            <field name="name">CSM TEST 055 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-055</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_056" model="product.template">
+            <field name="name">CSM TEST 056 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-056</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_057" model="product.template">
+            <field name="name">CSM TEST 057 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-057</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_058" model="product.template">
+            <field name="name">CSM TEST 058 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-058</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_059" model="product.template">
+            <field name="name">CSM TEST 059 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-059</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_060" model="product.template">
+            <field name="name">CSM TEST 060 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-060</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_061" model="product.template">
+            <field name="name">CSM TEST 061 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-061</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_062" model="product.template">
+            <field name="name">CSM TEST 062 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-062</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_063" model="product.template">
+            <field name="name">CSM TEST 063 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-063</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_064" model="product.template">
+            <field name="name">CSM TEST 064 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-064</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_065" model="product.template">
+            <field name="name">CSM TEST 065 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-065</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_066" model="product.template">
+            <field name="name">CSM TEST 066 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-066</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_067" model="product.template">
+            <field name="name">CSM TEST 067 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-067</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_068" model="product.template">
+            <field name="name">CSM TEST 068 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-068</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_069" model="product.template">
+            <field name="name">CSM TEST 069 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-069</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_070" model="product.template">
+            <field name="name">CSM TEST 070 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-070</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_071" model="product.template">
+            <field name="name">CSM TEST 071 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-071</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_072" model="product.template">
+            <field name="name">CSM TEST 072 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-072</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_073" model="product.template">
+            <field name="name">CSM TEST 073 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-073</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_074" model="product.template">
+            <field name="name">CSM TEST 074 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-074</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_075" model="product.template">
+            <field name="name">CSM TEST 075 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-075</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_076" model="product.template">
+            <field name="name">CSM TEST 076 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-076</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_077" model="product.template">
+            <field name="name">CSM TEST 077 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-077</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_078" model="product.template">
+            <field name="name">CSM TEST 078 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-078</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_079" model="product.template">
+            <field name="name">CSM TEST 079 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-079</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_080" model="product.template">
+            <field name="name">CSM TEST 080 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-080</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_081" model="product.template">
+            <field name="name">CSM TEST 081 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-081</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_082" model="product.template">
+            <field name="name">CSM TEST 082 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-082</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_083" model="product.template">
+            <field name="name">CSM TEST 083 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-083</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_084" model="product.template">
+            <field name="name">CSM TEST 084 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-084</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_085" model="product.template">
+            <field name="name">CSM TEST 085 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-085</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_086" model="product.template">
+            <field name="name">CSM TEST 086 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-086</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_087" model="product.template">
+            <field name="name">CSM TEST 087 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-087</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_088" model="product.template">
+            <field name="name">CSM TEST 088 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-088</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_089" model="product.template">
+            <field name="name">CSM TEST 089 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-089</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_090" model="product.template">
+            <field name="name">CSM TEST 090 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-090</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_091" model="product.template">
+            <field name="name">CSM TEST 091 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-091</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_092" model="product.template">
+            <field name="name">CSM TEST 092 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-092</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_093" model="product.template">
+            <field name="name">CSM TEST 093 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-093</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_094" model="product.template">
+            <field name="name">CSM TEST 094 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-094</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_095" model="product.template">
+            <field name="name">CSM TEST 095 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-095</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_096" model="product.template">
+            <field name="name">CSM TEST 096 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-096</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_097" model="product.template">
+            <field name="name">CSM TEST 097 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-097</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_098" model="product.template">
+            <field name="name">CSM TEST 098 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-098</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_099" model="product.template">
+            <field name="name">CSM TEST 099 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-099</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+        <record id="demo_consumable_100" model="product.template">
+            <field name="name">CSM TEST 100 - Consumable</field>
+            <field name="type">consu</field>
+            <field name="default_code">CSM-CN-100</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">True</field>
+            <field name="tracking">none</field>
+        </record>
+    </data>
+</odoo>
